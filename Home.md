@@ -1,2 +1,2 @@
-Welcome to the Demonic-Shooting wiki!
+Welcome to the Demonic-Shooting wiki!  
 This is a First Person Shooter...
