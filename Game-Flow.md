@@ -6,3 +6,5 @@ Se debe aprender los controles básicos. Posteriormente se requiere entrar a la 
 # Late Game  
 * En la Fase final del juego, se debe enfrentar a un gran Enemigo, en un lugar espacioso, en el que el jugador resolverá parte de la historia, al enfrentarse a un familiar.  
 El jugador debe acabar con aquello que busca destruir la humanidad, y para salvarla arriesgará su vida para pelear contra el jefe final.
+# Risk vs Reward  
+* Ahorrar munición con tus armas y matar con el arma cuerpo a cuerpo permite ahorrar créditos para otros objetos, pero a cambio te arriesgas que los enemigos te dañen o incluso que acaben con la vida del personaje.
