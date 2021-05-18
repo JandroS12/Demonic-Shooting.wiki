@@ -17,4 +17,4 @@
 # Periféricos requeridos/disponibles  
 * Teclado y Ratón
 # Fecha de publicación  
-Mediados de 2022
+* Mediados de 2022
