@@ -1,8 +1,10 @@
-* Cámara: Primera persona.
+# Cámara:  
+ * Primera persona.
 
-* Periféricos: Teclado, ratón, auriculares.
+# Periféricos:  
+ * Teclado, ratón, auriculares.
 
-* Controles:  
+# Controles:  
              - WASD → desplazamiento horizontal  
              - Esc → menú pausa/inventario  
              - Mouse drag → movimiento cámara  
