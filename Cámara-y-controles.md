@@ -12,3 +12,4 @@
  * Mouse2 → apuntar con herramienta equipada  
  * Mouse3 → cambiar herramienta equipada  
  * Tabulador → abrir inventario rápido  
+ * Espacio → saltar  
