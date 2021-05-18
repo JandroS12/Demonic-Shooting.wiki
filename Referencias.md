@@ -1,4 +1,4 @@
-Other games we were based on:  
+ # Juegos en los que se basa Demonic Shooting:  
 * Call of Duty: Zombies  
 ![](https://i.imgur.com/9892gSf.jpg)
 * Doom Classic  
