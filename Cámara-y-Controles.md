@@ -3,7 +3,7 @@
   
 
 ![](https://i.imgur.com/9892gSf.jpg)  
-* Call of Duty: Zombies  
+Referencia: Call of Duty: Zombies  
 
 # Periféricos:  
  * Teclado, ratón, auriculares.
