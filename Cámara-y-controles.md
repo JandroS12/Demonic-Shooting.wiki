@@ -5,7 +5,7 @@
  * Teclado, ratón, auriculares.
 
 # Controles:  
- * WASD → desplazamiento horizontal  
+ * WASD → desplazamiento  
  * Esc → menú pausa/inventario  
  * Mouse drag → movimiento cámara  
  * Mouse1 → usar herramienta equipada  
