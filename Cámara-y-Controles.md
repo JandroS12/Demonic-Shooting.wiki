@@ -1,9 +1,9 @@
 # Cámara:  
  * Primera persona.
   
-* Call of Duty: Zombies  
 
 ![](https://i.imgur.com/9892gSf.jpg)  
+* Call of Duty: Zombies  
 
 # Periféricos:  
  * Teclado, ratón, auriculares.
