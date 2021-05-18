@@ -7,3 +7,7 @@
   
 [Fases de Juego](https://github.com/JandroS12/Demonic-Shooting/wiki/Game-Flow)  
   
+[Mecánicas y dinámicas](https://github.com/JandroS12/Demonic-Shooting/wiki/Mec%C3%A1nicas-y-din%C3%A1micas)  
+  
+[Referencias](https://github.com/JandroS12/Demonic-Shooting/wiki/Referencias)  
+  
