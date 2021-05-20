@@ -37,3 +37,28 @@
 * Armas: Garras, colmillos.  
 
 * Items: Nada.
+### Hombre Lobo  
+* Descripción: Bestia de un tamaño muy superior al de un humano normal, con grandes garras y colmillos afilados. Parecido a un lobo humanoide muy grande, bipedo y sin raciocinio. Extremadamente ágiles.  
+
+* Encuentro: En el tercer nivel, es el enemigo principal de ese nivel.  
+
+* Imagen: Fotografía o dibujo conceptual del enemigo.  
+
+* Habilidades: Arañar al personaje principal causándole daño, atrapar al personaje gracias a sus garras y colmillos.  
+
+* Armas: Garras, colmillos.  
+
+* Items: Nada.
+
+### Estatua viviente
+* Descripción: Estatua de la mansión mágicamente animada para que ataque al personaje. Estas estatuas poseen una inteligencia abrumadora que usan para tender trampas a sus presas. De naturaleza robusta ya que suelen estar hechos de materiales muy robustos como la piedra. Extremadamente lentos.  
+
+* Encuentro: En el segundo nivel, es el enemigo principal de este nivel.  
+
+* Imagen: Fotografía o dibujo conceptual del enemigo.  
+
+* Habilidades: Atacar al enemigo con sus fuertes brazos y tender trampas a sus presas.  
+
+* Armas: Brazos.  
+
+* Items: Nada.
