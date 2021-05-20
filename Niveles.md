@@ -15,11 +15,13 @@ Los juegos comúnmente se dividen en niveles o en mapas secuenciales dentro de l
 * Personajes Edgar Lankou.  
 
 * Colorimetria:  
+
 ![](https://cdn.discordapp.com/attachments/758346320922017792/844964781513637888/unknown.png)  
 
 * Música y Efectos de Sonido: Cuervos, Viento, Hojas, Pasos, Disparo de ballesta, recarga de ballesta, acuchillada, Pisadas de ghouls, arañazos de ghouls y sonidos de ghouls.  
 
 * Blocking:  
+
 ![](https://cdn.discordapp.com/attachments/758346320922017792/844965419580522516/unknown.png)  
 
 # Nivel 2:
