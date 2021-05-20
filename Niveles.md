@@ -48,6 +48,28 @@ Los juegos comúnmente se dividen en niveles o en mapas secuenciales dentro de l
 ![](https://cdn.discordapp.com/attachments/758346320922017792/844967678614962216/unknown.png)  
 
 # Nivel 3:
-* Título del nivel: Biblioteca.
+* Título del nivel: Biblioteca.  
+
+* Encuentro: Sala posterior al hall.
+
+* Objetivos: Eliminar a todos los enemigos y sobrevivir todas las oleadas de monstruos.  
+
+* Enemigos: Hombres lobo.  
+
+* Items: Ballesta, cuchillo.  
+
+* Personajes: Edgar Lankou.  
+
+* Colorimetria:  
+
+![](https://cdn.discordapp.com/attachments/758346320922017792/844968405999157299/unknown.png)  
+
+* Música y efectos de sonido: Pasos, Disparo de ballesta, recarga de ballesta, acuchillada, sonido de pasar de ronda, Sonidos de lobos / hombres lobo, disparos en libros y diferentes superficies.  
+
+* Blocking:  
+
+![](https://cdn.discordapp.com/attachments/758346320922017792/844967678614962216/unknown.png)  
+
+
 
 
