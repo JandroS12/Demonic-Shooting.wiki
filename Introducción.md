@@ -24,5 +24,7 @@
 * Doom, COD Zombies, Castlevania, Halo, The Witcher 3.  
 # Periféricos requeridos/disponibles  
 * Teclado y Ratón
+# Versión
+* 0.1
 # Fecha de publicación  
 * Mediados de 2022
