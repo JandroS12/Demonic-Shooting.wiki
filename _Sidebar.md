@@ -11,5 +11,5 @@
   
 [Mecánicas y dinámicas](https://github.com/JandroS12/Demonic-Shooting/wiki/Mec%C3%A1nicas-y-din%C3%A1micas)  
   
-[Personajes](https://github.com/JandroS12/Demonic-Shooting/wiki/Personajes)  
+[Personajes, Enemigos y Objetos](https://github.com/JandroS12/Demonic-Shooting/wiki/Personajes)  
   
