@@ -7,7 +7,7 @@
   
 [Fases de Juego](https://github.com/JandroS12/Demonic-Shooting/wiki/Fases-de-Juego)  
 
-[https://github.com/JandroS12/Demonic-Shooting/wiki/Interfaces](Interfaces)
+[Interfaces](https://github.com/JandroS12/Demonic-Shooting/wiki/Interfaces)
   
 [Mecánicas y dinámicas](https://github.com/JandroS12/Demonic-Shooting/wiki/Mec%C3%A1nicas-y-din%C3%A1micas)  
   
