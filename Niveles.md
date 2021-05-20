@@ -25,6 +25,29 @@ Los juegos comúnmente se dividen en niveles o en mapas secuenciales dentro de l
 ![](https://cdn.discordapp.com/attachments/758346320922017792/844965419580522516/unknown.png)  
 
 # Nivel 2:
-* Título del nivel:
+* Título del nivel: Hall de la mansión.  
+
+* Encuentro: Sala principal al entrar a la mansión.  
+
+* Objetivos: Eliminar a todos los enemigos y sobrevivir todas las oleadas de monstruos.  
+
+* Enemigos: Estatuas.  
+
+* Items: Ballesta, cuchillo.  
+
+* Personajes: Edgar Lankou.  
+
+* Colorimetria:  
+
+![](https://cdn.discordapp.com/attachments/758346320922017792/844967228914925619/unknown.png)  
+
+* Música y Efectos de sonido: Pasos, Disparo de ballesta, recarga de ballesta, acuchillada, sonido de pasar de ronda, Sonidos de estatuas, Impacto de balas en las estatuas.  
+
+* Blocking:  
+
+![](https://cdn.discordapp.com/attachments/758346320922017792/844967678614962216/unknown.png)  
+
+# Nivel 3:
+* Título del nivel: Biblioteca.
 
 
