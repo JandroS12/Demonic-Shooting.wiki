@@ -67,6 +67,7 @@
 # Armas  
 ### Ballesta  
 * Una ballesta del siglo XlX, de madera con acabados en acero. Funcionará como arma inicial y tendrá un daño reducido, pero tendrá munición infinita, con lo que será una buena mejora de arma en fases posteriores del juego. Permite acabar con enemigos con una baja cadencia.  
+![Referencia ](https://static.turbosquid.com/Preview/001218/104/80/3D-ready-crossbow_DHQ.jpg)
 
 ### Cuchillo  
 * Navaja estándar, metálica con un diseño sencillo y proporciona al jugador eliminar enemigos sin gastar balas, pero, por su contra, se arriesga a recibir daño de estos.  
