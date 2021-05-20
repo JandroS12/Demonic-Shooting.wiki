@@ -1,5 +1,7 @@
 # Índice
 [Home](https://github.com/JandroS12/Demonic-Shooting/wiki)  
+
+[Miembros del proyecto](https://github.com/JandroS12/Demonic-Shooting/wiki/Miembros-del-equipo)
   
 [Introducción](https://github.com/JandroS12/Demonic-Shooting/wiki/Introducci%C3%B3n)  
   
