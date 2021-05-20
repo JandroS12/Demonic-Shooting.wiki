@@ -13,3 +13,7 @@
  * Doom Classic:  
 
 ![](https://xtremeretro.com/wp-content/uploads/2018/05/Doom-II-GT-Interactive-id-Software-PC-DOS-FPS-Xtreme-Retro.png)  
+
+ * Resident Evil Village:  
+
+![](https://cdn.mos.cms.futurecdn.net/Y8UzYFwrzpR8ynb6u2jmZ5.jpg)
