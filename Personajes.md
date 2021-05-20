@@ -6,4 +6,20 @@
 
 * Encuentro: El personaje desde el primer momento en el bosque cerca de la mansión.  
 
-* Armas: Ballesta,Cuchillo. 
+* Armas: Ballesta,Cuchillo.  
+  
+# Alastor LoveWood
+
+* Nombre del Personaje: Alastor LoveWood.  
+
+* Descripción: Hombre humano de edad avanzada, 52 años, que tiene un gran conocimiento de la ciencia.  
+
+* Concepto: Alastor conoce a Edgar Lankou, pero Edgar no sabe quién es. Ayuda a Edgar ofreciendole mejoras en su tienda ubicada en la mansión.  
+
+* Encuentro: Este personaje solo aparece en la sala de la tienda y no tiene habilidades.  
+
+* Armas: Ninguna.  
+
+* Items: Vial de agua bendita, M1 Garand.  
+
+* Personaje No-Jugable: Este personaje es el encargado de atender la tienda para que el jugador pueda mejorar al personaje principal.  
