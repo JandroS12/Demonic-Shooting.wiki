@@ -66,13 +66,13 @@
   
 # Armas  
 ### Ballesta  
-Una ballesta del siglo XlX, de madera con acabados en acero. Funcionará como arma inicial y tendrá un daño reducido, pero tendrá munición infinita, con lo que será una buena mejora de arma en fases posteriores del juego. Permite acabar con enemigos con una baja cadencia.  
+* Una ballesta del siglo XlX, de madera con acabados en acero. Funcionará como arma inicial y tendrá un daño reducido, pero tendrá munición infinita, con lo que será una buena mejora de arma en fases posteriores del juego. Permite acabar con enemigos con una baja cadencia.  
 
 ### Cuchillo  
-Navaja estándar, metálica con un diseño sencillo y proporciona al jugador eliminar enemigos sin gastar balas, pero, por su contra, se arriesga a recibir daño de estos.  
+* Navaja estándar, metálica con un diseño sencillo y proporciona al jugador eliminar enemigos sin gastar balas, pero, por su contra, se arriesga a recibir daño de estos.  
   
 ### M1 Garand  
-Fusil semiautomático, Estadounidense y potente que en oleadas iniciales matará de una bala en la cabeza y tendrá una gran función en rondas primerizas, pero rápidamente su utilidad se reducirá si esta no se mejora posteriormente.  
+* Fusil semiautomático, Estadounidense y potente que en oleadas iniciales matará de una bala en la cabeza y tendrá una gran función en rondas primerizas, pero rápidamente su utilidad se reducirá si esta no se mejora posteriormente.  
   
 ### Arma Especial  
-Arma eléctrica con un aspecto antiguo, que permitirá al jugador destrozar a sus enemigos de manera sencilla, con tiempo limitado.
+* Arma eléctrica con un aspecto antiguo, que permitirá al jugador destrozar a sus enemigos de manera sencilla, con tiempo limitado.
