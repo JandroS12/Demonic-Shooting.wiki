@@ -1,0 +1,28 @@
+# Lista de niveles:
+Los juegos comúnmente se dividen en niveles o en mapas secuenciales dentro de los cuales se debe cumplir con ciertos objetivos para progresar en el juego. Existen juegos en los cuales los niveles solo cambian a razón de la dificultad y los objetivos siguen siendo los mismos, de igual manera se deben describir esos cambios en esta sección.
+
+# Nivel 1:
+* Titulo del nivel: Forest Path  
+
+* Encuentro: Al iniciar el juego, apareces en el bosque y en el camino hasta la mansión, aprenderás los controles básicos.  
+
+* Objetivos: Eliminar a todos los enemigos que hayan por el camino, y aprender los controles básicos y llegar hasta la mansión.  
+
+* Enemigos: Ghouls.  
+
+* Items: Ballesta, cuchillo.  
+
+* Personajes Edgar Lankou.  
+
+* Colorimetria:  
+![](https://cdn.discordapp.com/attachments/758346320922017792/844964781513637888/unknown.png)  
+
+* Música y Efectos de Sonido: Cuervos, Viento, Hojas, Pasos, Disparo de ballesta, recarga de ballesta, acuchillada, Pisadas de ghouls, arañazos de ghouls y sonidos de ghouls.  
+
+* Blocking:  
+![](https://cdn.discordapp.com/attachments/758346320922017792/844965419580522516/unknown.png)  
+
+# Nivel 2:
+* Título del nivel:
+
+
