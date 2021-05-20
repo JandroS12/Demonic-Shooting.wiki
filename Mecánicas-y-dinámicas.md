@@ -4,3 +4,12 @@
  * Según el tiempo de compleción de cada nivel, a menos tiempo más puntuación, siempre local.
 # Guardar/Cargar:  
  * Punto de guardado físico dentro del nivel solo disponible entre niveles.
+
+# Referencias en mecánicas:  
+ * Call of Duty: Zombies  
+
+![](https://i.imgur.com/9892gSf.jpg)
+
+ * Doom Classic:  
+
+![](https://xtremeretro.com/wp-content/uploads/2018/05/Doom-II-GT-Interactive-id-Software-PC-DOS-FPS-Xtreme-Retro.png)  
